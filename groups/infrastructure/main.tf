@@ -5,9 +5,13 @@ terraform {
       source  = "hashicorp/aws"
       version = ">= 6.0, < 7.0"
     }
+    cloudinit = {
+      source  = "hashicorp/cloudinit"
+      version = "2.4.1"
+    }
     vault = {
       source  = "hashicorp/vault"
-      version = ">= 5.0, < 6.0"
+      version = "5.14.0"
     }
   }
 }
